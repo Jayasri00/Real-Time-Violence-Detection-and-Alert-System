@@ -1,4 +1,7 @@
 # Runtime dependencies for the Real-Time Violence Detection & Alert System
+# Pull lean CPU-only PyTorch wheels on cloud servers (avoids giant CUDA packages)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 opencv-python-headless>=4.8.1,<5.0
 torch>=2.2.0
 transformers>=4.35.2
