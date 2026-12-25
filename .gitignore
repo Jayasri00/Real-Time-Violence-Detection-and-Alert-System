@@ -1,0 +1,41 @@
+# Python cache & builds
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets (NEVER commit real credentials)
+.env
+.env.local
+
+# IDEs & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Large model weights & runtime data
+data/models/*
+!data/models/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+data/snapshots/*
+!data/snapshots/.gitkeep
+data/history/*
+!data/history/.gitkeep
+
+# Temp & Streamlit local config
+*.tmp
+temp_video.mp4
+.streamlit/
+.cache/

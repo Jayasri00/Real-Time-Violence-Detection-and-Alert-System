@@ -1,0 +1,11 @@
+# Runtime dependencies for the Real-Time Violence Detection & Alert System
+opencv-python-headless>=4.8.1,<5.0
+torch>=2.2.0
+transformers>=4.35.2
+safetensors>=0.4.0
+numpy>=1.24.3
+pandas>=2.0.0
+streamlit>=1.37.0
+plotly>=5.17.0
+twilio>=8.10.0
+python-dotenv>=1.0.0
